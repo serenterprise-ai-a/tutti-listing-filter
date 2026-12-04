@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "tutti listing filter",
+  "version": "0.1.0",
+  "description": "Hides cross-posted Ricardo auction listings on tutti.ch so only native tutti listings remain.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.tutti.ch/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.tutti.ch/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "tutti listing filter"
+  }
+}
