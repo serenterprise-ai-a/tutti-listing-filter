@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
   "name": "tutti listing filter",
-  "version": "0.1.0",
-  "description": "Hides cross-posted Ricardo auction listings on tutti.ch so only native tutti listings remain.",
+  "version": "0.2.0",
+  "description": "Hides cross-posted Ricardo auction and homegate.ch real-estate listings on tutti.ch so only native tutti listings remain.",
   "permissions": ["storage"],
-  "host_permissions": ["https://www.tutti.ch/*"],
+  "host_permissions": ["https://tutti.ch/*", "https://www.tutti.ch/*"],
   "content_scripts": [
     {
-      "matches": ["https://www.tutti.ch/*"],
+      "matches": ["https://tutti.ch/*", "https://www.tutti.ch/*"],
       "js": ["content.js"],
       "run_at": "document_idle"
     }

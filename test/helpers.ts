@@ -21,6 +21,8 @@ export interface CardOptions {
   label?: string | null;
   description?: string;
   title?: string;
+  /** Plain-text suffix appended to the meta line (e.g. ", auf homegate.ch"), no element. */
+  metaSuffix?: string;
 }
 
 /** A single result card wrapped in extra divs, mimicking tutti's nesting. */
@@ -34,7 +36,7 @@ export function cardHtml(opts: CardOptions = {}): string {
       <div class="card-text">
         <a href="${href}"><h2>${opts.title ?? 'Ein Inserat'}</h2></a>
         <p class="desc">${opts.description ?? 'Eine Beschreibung.'}</p>
-        <div class="meta">Zürich, 8000, 27.11.2026${label}</div>
+        <div class="meta">Zürich, 8000, 27.11.2026${opts.metaSuffix ?? ''}${label}</div>
         <div class="price">CHF 10.-</div>
       </div>
     </div>

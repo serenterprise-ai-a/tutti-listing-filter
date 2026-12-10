@@ -1,8 +1,8 @@
 {
   "name": "tutti-listing-filter",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Chrome MV3 extension that hides cross-posted Ricardo auction listings on tutti.ch",
+  "description": "Chrome MV3 extension that hides cross-posted Ricardo and homegate.ch listings on tutti.ch",
   "type": "module",
   "engines": {
     "node": ">=22"

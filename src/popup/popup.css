@@ -35,3 +35,7 @@ body {
   color: #555;
   min-height: 1em;
 }
+
+.toggle-row + .toggle-row {
+  margin-top: 6px;
+}
